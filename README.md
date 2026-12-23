@@ -59,3 +59,7 @@ Hello, World!
 2. 在新分支上修改 `README.md` 并提交（Commit）
 3. 发起 Pull Request，展示两个分支的差异
 4. 评审通过后合并回 `main`，并删除临时分支
+
+## 推送方式
+
+本仓库通过 GitHub CLI 走 HTTPS 免密推送：git 的凭证助手自动向 `gh` 获取 OAuth 凭证，无需手动输入账号密码或配置 SSH 密钥。

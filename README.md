@@ -50,3 +50,12 @@ Hello, World!
 - [GitHub 官方 Hello World 教程](https://docs.github.com/zh/get-started/start-your-journey/hello-world)
 - [GitHub 交互式课程 GitHub Skills](https://skills.github.com/)
 - [GitHub 中文文档](https://docs.github.com/zh)
+
+## 练习记录
+
+本仓库已完成一次完整的 GitHub Flow 练习：
+
+1. 从 `main` 创建分支 `readme-edits`
+2. 在新分支上修改 `README.md` 并提交（Commit）
+3. 发起 Pull Request，展示两个分支的差异
+4. 评审通过后合并回 `main`，并删除临时分支

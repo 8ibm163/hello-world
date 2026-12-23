@@ -8,6 +8,7 @@
 | --- | --- |
 | `README.md` | 项目说明与 GitHub 入门操作指引 |
 | `hello.py` | Python 版 Hello World 程序 |
+| `.gitignore` | 忽略缓存、密钥、编辑器配置等不应提交的文件 |
 
 ## 运行 Hello World
 

@@ -1,5 +1,7 @@
 # PR #2 八步流程复现（2026-12-29）
 
+- 文件路径：PR2_REPLAY.md
 - 目的：验证 GitHub MCP 写链路与三智能体协同闭环
-- 仓库文件清单：README.md、hello.py、.gitignore、PR2_REPLAY.md
-- 验收标准：PR 创建、独立评审、修订、复审、关闭清理
+- 仓库文件清单（4 个）：README.md、hello.py、.gitignore、PR2_REPLAY.md
+- 八步执行流程：1 需求锁定、2 基线校验、3 建分支实现、4 提交开 PR、5 独立评审、6 修订补交、7 定向复审、8 关闭清理复盘
+- 验收标准（5 项）：PR 创建、独立评审、修订、复审、关闭清理

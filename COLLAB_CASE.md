@@ -1,7 +1,1 @@
-# 协同案例 2026-12-29
-
-本次用于验证 Codex 实现 + OpenCode 独立评审。
-
-仓库里有若干文件。
-
-提交信息：test: add collab case for review
+IyDljY/lkIzmoYjkvosgMjAyNi0xMi0yOQoK5pys5qyh55So5LqO6aqM6K+BIENvZGV4IOWunueOsCArIE9wZW5Db2RlIOeLrOeri+ivhOWuoeOAggoK5pys5YiG5pSv5a6e6ZmF5paH5Lu25YWxIDQg5Liq77yaUkVBRE1FLm1k44CBaGVsbG8ucHnjgIEuZ2l0aWdub3Jl44CBQ09MTEFCX0NBU0UubWTvvJvmnKzmrKEgUFIg5LuF5paw5aKeIENPTExBQl9DQVNFbWTjgIIKCuaPkOS6pOS/oeaBr++8mnRlc3Q6IGFkZCBjb2xsYWIgY2FzZSBmb3IgcmV2aWV3Cg==
